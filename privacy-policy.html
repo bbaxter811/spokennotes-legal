@@ -22,7 +22,7 @@
 <body>
     <h1>Privacy Policy</h1>
     <p class="effective-date">Effective Date: February 10, 2026</p>
-    <p class="effective-date">Last Updated: February 10, 2026</p>
+    <p class="effective-date">Last Updated: February 11, 2026</p>
 
     <h2>1. Introduction</h2>
     <p>
@@ -41,9 +41,10 @@
     <h3>2.1 Account Information</h3>
     <p>When you create an account, we collect:</p>
     <ul>
-        <li>Email address (required for account creation and email delivery)</li>
-        <li>Phone number (optional, only if you choose to use SMS messaging features)</li>
-        <li>Account credentials (securely hashed)</li>
+        <li><strong>Email address:</strong> Required for account creation and email delivery</li>
+        <li><strong>Phone number:</strong> Optional. Only collected if you voluntarily provide it during signup to enable SMS messaging features. You can remove your phone number at any time.</li>
+        <li><strong>Account credentials:</strong> Securely hashed using industry-standard encryption</li>
+        <li><strong>Name:</strong> Optional. Used for personalization if provided</li>
     </ul>
 
     <h3>2.2 Voice Recordings and Transcriptions</h3>
@@ -69,11 +70,29 @@
     <p>
         When you send messages through the app, we log:
     </p>
-    <ul>
-        <li>Delivery status (sent, delivered, failed)</li>
+    <ul>, undelivered)</li>
         <li>Timestamp of message</li>
         <li>Recipient information (phone number or email you specified)</li>
-        <li>Message content is logged for troubleshooting but NOT used for marketing</li>
+        <li>Message content (logged for troubleshooting and support, NOT used for marketing)</li>
+        <li>Provider message IDs (Twilio SID or SendGrid message ID)</li>
+    </ul>
+
+    <h3>2.5 SMS Consent and Opt-In Data</h3>
+    <p>
+        If you provide a phone number for SMS features, we collect and store:
+    </p>
+    <ul>
+        <li><strong>Consent status:</strong> Whether you have confirmed opt-in to receive SMS messages (yes/no)</li>
+        <li><strong>Consent timestamp:</strong> Exact date and time you confirmed SMS opt-in (e.g., when you replied YES to our confirmation message)</li>
+        <li><strong>Consent method:</strong> How consent was obtained ("voice_command" when you say "send me a text" or "web_signup" when you provide phone during registration)</li>
+        <li><strong>Consent IP address:</strong> Your IP address at time of consent (for fraud prevention and compliance audits)</li>
+        <li><strong>Opt-out status:</strong> If you later reply STOP, we log the opt-out timestamp and reason</li>
+    </ul>
+    <p>
+        This data is collected to comply with US telecommunications regulations (TCPA, A2P 10DLC) and to protect 
+        both you and us from unauthorized messaging. It is retained for regulatory compliance and may be provided 
+        to carriers or regulators upon lawful request.
+    </p<li>Message content is logged for troubleshooting but NOT used for marketing</li>
     </ul>
 
     <h2>3. How We Use Your Information</h2>
@@ -101,12 +120,19 @@
     
     <p>We use the following third-party services to operate the app:</p>
 
-    <h3>4.1 Twilio (SMS Delivery)</h3>
+    <h3>4.1 Twilio (SMS Delivery and Reply Processing)</h3>
     <p>
         When you send SMS messages, we use Twilio to deliver them. Twilio processes your phone number 
-        and message content only for delivery. See Twilio's privacy policy: 
-        <a href="https://www.twilio.com/legal/privacy">https://www.twilio.com/legal/privacy</a>
+        and message content for delivery. Additionally:
     </p>
+    <ul>
+        <li><strong>SMS Replies:</strong> When you reply to an SMS (e.g., reply YES to opt-in or STOP to opt-out), 
+        Twilio forwards your reply to our servers via webhook. We process your reply to update your consent status.</li>
+        <li><strong>Delivery Status:</strong> Twilio provides delivery status updates (delivered, undelivered, failed) 
+        which we log for analytics and support purposes.</li>
+        <li><strong>Data Sharing:</strong> Twilio does NOT use your data for their own marketing. See Twilio's privacy policy: 
+        <a href="https://www.twilio.com/legal/privacy">https://www.twilio.com/legal/privacy</a></li>
+    </ul>
 
     <h3>4.2 SendGrid (Email Delivery)</h3>
     <p>
@@ -135,8 +161,16 @@
         <li><strong>Voice Recordings:</strong> Deleted within 24 hours after transcription</li>
         <li><strong>Transcriptions:</strong> Retained until you delete them or close your account</li>
         <li><strong>Account Data:</strong> Retained while your account is active</li>
-        <li><strong>Logs:</strong> Retained for 90 days for troubleshooting, then deleted</li>
+        <li><strong>Message Logs:</strong> Retained for 90 days for troubleshooting and analytics, then deleted</li>
+        <li><strong>Consent Records:</strong> Retained for 7 years after account closure (required by US telecommunications law for compliance audits)</li>
+        <li><strong>Deleted Account Data:</strong> Permanently deleted within 30 days of account deletion, except consent records which are retained for regulatory compliance</li>
     </ul>
+    <p>
+        <strong>Why We Keep Consent Records:</strong> US carriers and regulators can audit our SMS practices. 
+        If you received an SMS from us, we must be able to prove you consented. This protects you from spam 
+        and protects us from false complaints. These records contain: phone number, consent timestamp, 
+        consent method, and opt-out status (if applicable).
+    </p>
 
     <h2>6. Your Rights and Choices</h2>
     
@@ -151,15 +185,44 @@
 
     <h2>7. SMS Messaging Specific Privacy</h2>
     
-    <p>If you provide your phone number for SMS features:</p>
+    <h3>7.1 What SMS Data We Collect</h3>
+    <p>If you provide your phone number for SMS features, we collect:</p>
     <ul>
-        <li>We will ONLY send messages you explicitly request via voice command</li>
-        <li>No promotional or marketing SMS messages will be sent</li>
-        <li>Reply STOP to any message to opt-out immediately</li>
-        <li>Reply HELP for support information</li>
-        <li>Message frequency depends on your usage (you control it)</li>
-        <li>Standard carrier message and data rates may apply</li>
+        <li><strong>Phone number:</strong> E.164 format (e.g., +14438004564)</li>
+        <li><strong>Opt-in status:</strong> Whether you've confirmed consent by replying YES</li>
+        <li><strong>Consent timestamp:</strong> When you confirmed (or withdrew) consent</li>
+        <li><strong>Consent source:</strong> How consent was obtained (voice command or signup form)</li>
+        <li><strong>Consent IP address:</strong> Your IP at time of consent (fraud prevention)</li>
+        <li><strong>SMS replies:</strong> If you reply YES, STOP, or HELP, we process and log these commands</li>
+        <li><strong>Delivery outcomes:</strong> Whether messages were delivered, failed, or carrier-blocked</li>
     </ul>
+
+    <h3>7.2 SMS Message Rules</h3>
+    <ul>
+        <li>We will ONLY send messages you explicitly request via voice command (e.g., "send me a text saying...")</li>
+        <li>No promotional or marketing SMS messages will EVER be sent</li>
+        <li>First SMS requires explicit consent: You must reply YES to confirm before receiving content messages</li>
+        <li>Message frequency depends on your usage (you control it by using the app)</li>
+        <li>Standard carrier message and data rates may apply (check your phone plan)</li>
+    </ul>
+
+    <h3>7.3 Opt-Out Rights</h3>
+    <ul>
+        <li><strong>Reply STOP:</strong> Instantly opt-out from any message. Your opt-out is logged immediately.</li>
+        <li><strong>Remove Phone:</strong> Delete your phone number in app settings to stop all SMS</li>
+        <li><strong>Reply HELP:</strong> Get support information via SMS</li>
+        <li><strong>Consent Withdrawal:</strong> Opting out removes your consent but doesn't delete consent history (retained 7 years for compliance)</li>
+    </ul>
+
+    <h3>7.4 Third-Party Access to SMS Data</h3>
+    <p><strong>Who can access your SMS consent data:</strong></p>
+    <ul>
+        <li><strong>Twilio:</strong> Processes SMS delivery but doesn't retain consent data</li>
+        <li><strong>US Carriers:</strong> May request consent proof during audits (we provide timestamped records)</li>
+        <li><strong>Regulators:</strong> FCC or state authorities may request records for compliance investigations</li>
+        <li><strong>Law Enforcement:</strong> Only with valid subpoena or court order</li>
+    </ul>
+    <p>We will never sell or share your phone number/SMS data with marketers or advertisers.</p>
 
     <h2>8. Data Security</h2>
     
