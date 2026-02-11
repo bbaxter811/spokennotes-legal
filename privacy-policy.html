@@ -26,9 +26,11 @@
 
     <h2>1. Introduction</h2>
     <p>
-        Spoken Notes ("we", "our", or "us") is a voice transcription application that allows users to 
-        dictate voice notes and receive transcriptions via SMS or email. We are committed to protecting 
-        your privacy and handling your data transparently.
+        Spoken Notes ("we", "our", or "us") is a voice notes and AI-assisted productivity app that records 
+        audio, generates transcripts, and helps users create and send content (email, SMS where available), 
+        and generate documents and reminders. We store recordings and transcripts so users can access them 
+        later, subject to plan limits and retention settings. We are committed to protecting your privacy 
+        and handling your data transparently.
     </p>
 
     <div class="highlight">
@@ -52,10 +54,11 @@
         When you use the app to record voice notes:
     </p>
     <ul>
-        <li>Voice recordings are temporarily processed for transcription</li>
-        <li>Transcribed text is stored in your account</li>
-        <li>Audio files are NOT permanently stored after transcription (deleted within 24 hours)</li>
-        <li>You can delete your transcriptions at any time from the app</li>
+        <li>We do store audio recordings for later playback and reference</li>
+        <li>Transcribed text is stored in your account alongside the audio</li>
+        <li><strong>Default retention:</strong> Audio files are stored for up to 24 months by default</li>
+        <li><strong>User option:</strong> You can mark recordings as "Permanent" to keep them indefinitely</li>
+        <li><strong>User deletion:</strong> You can delete audio and transcriptions at any time. Deleted files are removed from active storage and backups per normal backup retention windows</li>
     </ul>
 
     <h3>2.3 Usage Data</h3>
@@ -141,11 +144,12 @@
         <a href="https://www.twilio.com/legal/privacy">https://www.twilio.com/legal/privacy</a>
     </p>
 
-    <h3>4.3 Google Gemini AI (Speech-to-Text)</h3>
+    <h3>4.3 OpenAI Whisper (Speech-to-Text)</h3>
     <p>
-        Voice recordings are sent to Google Gemini AI for transcription. Audio is processed in real-time 
-        and not retained by Google for model training unless you explicitly opt-in. See Google's privacy policy: 
-        <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>
+        Voice recordings are sent to OpenAI's Whisper API for transcription. Audio is processed for 
+        transcription purposes and OpenAI's policy states they do not use API data to train their models. 
+        See OpenAI's privacy policy and API data usage terms: 
+        <a href="https://openai.com/policies/privacy-policy">https://openai.com/policies/privacy-policy</a>
     </p>
 
     <h3>4.4 Supabase (Database)</h3>
@@ -158,11 +162,12 @@
     <h2>5. Data Retention</h2>
     
     <ul>
-        <li><strong>Voice Recordings:</strong> Deleted within 24 hours after transcription</li>
-        <li><strong>Transcriptions:</strong> Retained until you delete them or close your account</li>
+        <li><strong>Voice Recordings:</strong> Stored for up to 24 months by default. You can mark recordings as "Permanent" to keep them indefinitely, or delete them at any time.</li>
+        <li><strong>Transcriptions:</strong> Retained as long as the associated audio recording exists, or until you delete them</li>
         <li><strong>Account Data:</strong> Retained while your account is active</li>
-        <li><strong>Message Logs:</strong> Retained for 90 days for troubleshooting and analytics, then deleted</li>
+        <li><strong>SMS/Email Logs:</strong> Retained for compliance and audit purposes. We keep these logs to track delivery status and consent records.</li>
         <li><strong>Consent Records:</strong> Retained for 7 years after account closure (required by US telecommunications law for compliance audits)</li>
+        <li><strong>Backups:</strong> Deleted data is removed from active storage immediately and from backups during normal backup rotation cycles</li>
         <li><strong>Deleted Account Data:</strong> Permanently deleted within 30 days of account deletion, except consent records which are retained for regulatory compliance</li>
     </ul>
     <p>
@@ -188,7 +193,7 @@
     <h3>7.1 What SMS Data We Collect</h3>
     <p>If you provide your phone number for SMS features, we collect:</p>
     <ul>
-        <li><strong>Phone number:</strong> E.164 format (e.g., +14438004564)</li>
+        <li><strong>Phone number:</strong> E.164 format (e.g., +15551234567)</li>
         <li><strong>Opt-in status:</strong> Whether you've confirmed consent by replying YES</li>
         <li><strong>Consent timestamp:</strong> When you confirmed (or withdrew) consent</li>
         <li><strong>Consent source:</strong> How consent was obtained (voice command or signup form)</li>
@@ -263,7 +268,7 @@
     
     <p>If you have questions about this privacy policy or our data practices:</p>
     <ul>
-        <li><strong>Email:</strong> bbaxter811@gmail.com</li>
+        <li><strong>Email:</strong> bbaxter811@outlook.com</li>
         <li><strong>Business Name:</strong> The Bax Group LLC</li>
     </ul>
 
@@ -276,7 +281,7 @@
         <li>Right to opt-out of sale of personal information (we don't sell data)</li>
         <li>Right to non-discrimination for exercising your privacy rights</li>
     </ul>
-    <p>To exercise these rights, contact us at bbaxter811@gmail.com</p>
+    <p>To exercise these rights, contact us at bbaxter811@outlook.com</p>
 
     <hr style="margin-top: 50px; border: 0; border-top: 1px solid #ccc;">
     <p style="text-align: center; color: #7f8c8d; font-size: 14px;">
